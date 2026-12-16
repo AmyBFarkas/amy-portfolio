@@ -1,0 +1,198 @@
+.fob-hero {
+    display: grid;
+    grid-template-columns: 1.4fr .65fr;
+    gap: 3rem;
+    align-items: center;
+    padding-block: 4rem
+}
+
+.fob-hero img {
+    width: 100%;
+    max-height: 440px;
+    object-fit: contain
+}
+
+.fob-hero .eyebrow {
+    margin-top: 2rem
+}
+
+.fob-facts {
+    background: var(--taupe);
+    padding: 2rem 0;
+    text-align: center
+}
+
+.fob-facts strong {
+    display: block;
+    font: 500 2.4rem var(--serif)
+}
+
+.fob-grid {
+    display: grid;
+    gap: 1.5rem;
+    align-items: start
+}
+
+.fob-grid.two {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+}
+
+.fob-grid.three {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+}
+
+.fob-content {
+    padding-block: 3rem
+}
+
+.fob-content section {
+    padding-block: 2.5rem;
+    border-bottom: 1px solid var(--taupe)
+}
+
+.fob-content section:first-child {
+    padding-top: 0
+}
+
+.fob-content section:last-of-type {
+    margin-bottom: 2rem
+}
+
+.fob-panel {
+    background: #eee6df;
+    padding: 1.5rem
+}
+
+.fob-modules {
+    align-items: stretch
+}
+
+.fob-modules article {
+    border: 1px solid var(--taupe);
+    border-top: 5px solid var(--module-color);
+    padding: 1.3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start
+}
+
+.fob-modules article .button {
+    margin-top: auto
+}
+
+.fob-content figure {
+    margin: 0
+}
+
+.fob-content figure img {
+    width: 100%;
+    height: auto;
+    border: 1px solid var(--taupe)
+}
+
+.fob-note,
+.fob-content figcaption {
+    font-size: .9rem;
+    margin-top: 1rem
+}
+
+.fob-docs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem
+}
+
+.fob-docs a {
+    border: 1px solid var(--taupe);
+    padding: 1rem;
+    text-underline-offset: 4px
+}
+
+@media(max-width:720px) {
+
+    .fob-hero,
+    .fob-grid.two,
+    .fob-grid.three,
+    .fob-docs {
+        grid-template-columns: 1fr
+    }
+
+    .fob-hero {
+        padding-block: 2.5rem
+    }
+
+    .fob-hero img {
+        max-height: 320px
+    }
+
+    .fob-content {
+        padding-block: 2rem
+    }
+}
+
+/* Featured project report */
+
+.fob-report {
+    background: #EDE6DE;
+    padding: 2rem;
+    margin: 1.5rem 0 2rem;
+}
+
+.fob-report h3 {
+    font-size: 2rem;
+    margin: .5rem 0;
+}
+
+.fob-report-meta {
+    font-size: .95rem;
+    font-weight: 500;
+    margin: 0 0 1.25rem;
+}
+
+.fob-report .fob-report-button {
+    background: var(--brown);
+    color: var(--ivory);
+    margin-top: .5rem;
+}
+
+.fob-report .fob-report-button:hover {
+    background: var(--ivory);
+    color: var(--brown);
+}
+
+/* Supporting design artifacts */
+
+.fob-artifact-heading {
+    margin-bottom: 1rem;
+}
+
+.fob-artifacts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.fob-artifacts article {
+    border: 1px solid #D8C4B5;
+    padding: 1.25rem;
+}
+
+.fob-artifacts a {
+    font-weight: 500;
+}
+
+.fob-artifacts p {
+    font-size: 1rem;
+    line-height: 1.6;
+    margin: .75rem 0 0;
+}
+
+@media (max-width: 760px) {
+    .fob-artifacts {
+        grid-template-columns: 1fr;
+    }
+
+    .fob-report {
+        padding: 1.5rem;
+    }
+}

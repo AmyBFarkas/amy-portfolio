@@ -1,0 +1,276 @@
+:root {
+  --mighty-theme-color: #00b097;
+}
+
+/* Type Style: display */
+.mighty-type-style-display {
+
+    font-family: "Cormorant" !important;
+    --mighty-font-family: "Cormorant" !important;
+
+
+font-weight: 400;
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-display {
+    font-size: 60px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-display {
+    font-size: 53px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-display {
+    font-size: 45px;
+}
+}
+
+
+/* Type Style: heading-large */
+.mighty-type-style-heading-large {
+
+    font-family: "Cormorant" !important;
+    --mighty-font-family: "Cormorant" !important;
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-heading-large {
+    font-size: 32px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-heading-large {
+    font-size: 29px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-heading-large {
+    font-size: 27px;
+}
+}
+
+
+/* Type Style: heading */
+.mighty-type-style-heading {
+
+    font-family: "Cormorant" !important;
+    --mighty-font-family: "Cormorant" !important;
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-heading {
+    font-size: 36px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-heading {
+    font-size: 33px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-heading {
+    font-size: 30px;
+}
+}
+
+
+/* Type Style: subheading */
+.mighty-type-style-subheading {
+
+    font-family: "Cormorant" !important;
+    --mighty-font-family: "Cormorant" !important;
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-subheading {
+    font-size: 30px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-subheading {
+    font-size: 28px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-subheading {
+    font-size: 25px;
+}
+}
+
+
+/* Type Style: body */
+.mighty-type-style-body {
+
+    font-family: "Montserrat" !important;
+    --mighty-font-family: "Montserrat" !important;
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-body {
+    font-size: 18px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-body {
+    font-size: 17px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-body {
+    font-size: 17px;
+}
+}
+
+
+/* Type Style: body-small */
+.mighty-type-style-body-small {
+
+    font-family: "Montserrat" !important;
+    --mighty-font-family: "Montserrat" !important;
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-body-small {
+    font-size: 16px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-body-small {
+    font-size: 16px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-body-small {
+    font-size: 16px;
+}
+}
+
+
+/* Type Style: micro */
+.mighty-type-style-micro {
+
+    font-family: "Cormorant" !important;
+    --mighty-font-family: "Cormorant" !important;
+
+
+
+
+
+
+
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-micro {
+    font-size: 16px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-micro {
+    font-size: 16px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-micro {
+    font-size: 16px;
+}
+}
+
+
+/* Type Style: button */
+.mighty-type-style-button {
+
+    font-family: "Cormorant" !important;
+    --mighty-font-family: "Cormorant" !important;
+
+
+
+
+
+letter-spacing: 0.5px;
+text-transform: uppercase;
+
+}
+
+@media (min-width: 1280px) {
+.mighty-type-style-button {
+    font-size: 16px;
+}
+}
+
+@media (min-width: 600px) and (max-width: 1279px) {
+.mighty-type-style-button {
+    font-size: 16px;
+}
+}
+
+@media (max-width: 599px) {
+.mighty-type-style-button {
+    font-size: 16px;
+}
+}
+/** Interactive Body Font **/
+body { font-family: "Montserrat" }
