@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Module 3: Quality</title><style>html,body{margin:0;height:100%;overflow:hidden}iframe{display:block;border:0;width:100%;height:100%}</style><script>
+// Standalone demonstration adapter: progress is session-only, never sent to an LMS.
+let chunk='',status='incomplete';
+window.LESSON_STATUS_PASSED='passed';window.LESSON_STATUS_FAILED='failed';
+window.IsLmsPresent=function(){return false;};
+window.GetDataChunk=function(){return chunk || '';};
+window.SetDataChunk=function(value){chunk=String(value);return true;};
+window.GetStatus=function(){return String(status);};
+window.SetPassed=function(){status='passed';return true;};
+window.SetFailed=function(){status='failed';return true;};
+window.ResetStatus=function(){status='incomplete';return true;};
+window.SetReachedEnd=function(){if(status!=='passed')status='completed';return true;};
+window.GetStudentID=function(){return 'portfolio-demo';};
+window.CreateResponseIdentifier=function(id,text){return {id:id,text:text};};
+window.MatchingResponse=function(source,target){this.source=source;this.target=target;};
+for(const name of ['CommitData','Finish','RecordFillInInteraction','RecordMatchingInteraction','RecordMultipleChoiceInteraction','SetBookmark','SetLanguagePreference','SetObjectiveStatus','SetScore','WriteToDebug'])window[name]=function(){return true; /* standalone demonstration */};
+window.ConcedeControl=function(){window.location.reload();};
+</script></head><body><iframe id="content-frame" title="Quality course" src="scormcontent/index.html#/preview" allowfullscreen></iframe></body></html>
